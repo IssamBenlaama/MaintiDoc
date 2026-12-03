@@ -1,0 +1,40 @@
+# Configuration des utilisateurs fictifs et leurs groupes d'accès
+users:
+  tech_capteur_01:
+    nom: "Ahmed Benjelloun"
+    groupes:
+      - techniciens_capteurs
+    description: "Technicien responsable des caméras et gilets GPS"
+  
+  tech_collecte_01:
+    nom: "Fatima El Idrissi"
+    groupes:
+      - techniciens_collecte
+    description: "Technicienne responsable des consoles et serveurs de collecte"
+  
+  responsable_01:
+    nom: "Youssef Tazi"
+    groupes:
+      - responsables
+    description: "Responsable maintenance avec accès à tous les documents"
+
+# Définition des groupes et leurs permissions
+groupes:
+  techniciens_capteurs:
+    description: "Techniciens en charge des capteurs de suivi (caméras, gilets, dock)"
+    nombre_documents: 21
+    familles:
+      - capteurs_suivi
+  
+  techniciens_collecte:
+    description: "Techniciens en charge de la collecte et des serveurs"
+    nombre_documents: 18
+    familles:
+      - collecte_donnees
+  
+  responsables:
+    description: "Responsables avec accès complet"
+    nombre_documents: 40
+    familles:
+      - capteurs_suivi
+      - collecte_donnees

@@ -1,0 +1,21 @@
+﻿question_id,type,evaluable,recall_at_5,mrr_at_10,temps_ms,top5_docs
+Q01,photo,True,1.0,0.5,24539.4,manuel_pulsevest_v2 p.3 ; manuel_pulsedock_d1 p.3 ; photo_dock_gps_orange p.1 ; codes_alarme_pulsevest_dock p.2 ; manuel_pulsedock_d1 p.2
+Q02,normal,True,1.0,1.0,139.9,proc_calibration_camera_v1 p.2 ; proc_calibration_camera_v1 p.1 ; manuel_pulsedock_d1 p.2 ; proc_remplacement_camera_v2 p.3 ; proc_remplacement_camera_v1 p.2
+Q03,normal,True,1.0,1.0,108.2,proc_charge_synchro_gilets_v1 p.2 ; proc_charge_synchro_gilets_v1 p.3 ; manuel_trackeye_t4 p.3 ; proc_charge_synchro_gilets_v1 p.1 ; photo_unite_traitement_t4_orange p.1
+Q04,photo,True,1.0,1.0,385.1,manuel_trackeye_t4 p.4 ; manuel_trackeye_t4 p.3 ; photo_unite_traitement_t4_orange p.1 ; codes_alarme_trackeye_t4 p.2 ; manuel_pulsedock_d1 p.2
+Q05,photo,True,0.0,0.125,368.1,manuel_pulsedock_d1 p.3 ; codes_alarme_pulsevest_dock p.3 ; photo_dock_gps_orange p.1 ; codes_alarme_pulsevest_dock p.2 ; manuel_pulsedock_d1 p.2
+Q06,ambigu,True,0.0,0.1667,699.5,manuel_trackeye_t4 p.4 ; proc_calibration_camera_v1 p.1 ; photo_unite_traitement_t4_orange p.1 ; manuel_trackeye_t4 p.2 ; manuel_trackeye_t4 p.3
+Q07,contradictoire,True,1.0,1.0,99.5,proc_remplacement_camera_v2 p.2 ; proc_remplacement_camera_v1 p.2 ; proc_remplacement_camera_v1 p.2 ; proc_remplacement_camera_v2 p.1 ; proc_remplacement_camera_v1 p.3
+Q08,normal,True,1.0,1.0,176.5,proc_nettoyage_objectif_v1 p.1 ; proc_nettoyage_objectif_v1 p.2 ; photo_unite_traitement_t4_orange p.1 ; proc_remplacement_camera_v2 p.1 ; proc_remplacement_camera_v1 p.2
+Q09,photo,True,1.0,0.5,422.8,manuel_tagstation_c3 p.3 ; codes_alarme_tagstation_c3 p.1 ; photo_console_sync_error p.1 ; proc_resynchronisation_horloges_v1 p.3 ; manuel_tagstation_c3 p.3
+Q10,contradictoire,True,1.0,1.0,110.4,proc_redemarrage_service_fusion_v1 p.1 ; proc_redemarrage_service_fusion_v2 p.1 ; manuel_mergeserver_m1 p.3 ; proc_redemarrage_service_fusion_v1 p.2 ; manuel_tagstation_c3 p.3
+Q11,normal,True,1.0,1.0,129.3,proc_sauvegarde_serveur_v1 p.1 ; manuel_mergeserver_m1 p.5 ; photo_panneau_serveur_orange p.1 ; manuel_mergeserver_m1 p.1 ; manuel_mergeserver_m1 p.3
+Q12,ambigu,True,1.0,1.0,119.0,proc_resynchronisation_horloges_v1 p.2 ; proc_resynchronisation_horloges_v1 p.3 ; photo_console_sync_error p.1 ; proc_resynchronisation_horloges_v1 p.1 ; manuel_tagstation_c3 p.3
+Q13,photo,True,1.0,1.0,947.9,manuel_mergeserver_m1 p.4 ; codes_alarme_mergeserver_m1 p.2 ; manuel_mergeserver_m1 p.3 ; manuel_mergeserver_m1 p.4 ; photo_panneau_serveur_orange p.1
+Q14,normal,True,1.0,1.0,115.1,proc_demarrage_collecte_v1 p.1 ; proc_demarrage_collecte_v1 p.2 ; photo_console_sync_error p.1 ; proc_demarrage_collecte_v1 p.3 ; manuel_tagstation_c3 p.3
+Q15,normal,True,1.0,0.25,116.6,manuel_tagstation_c3 p.5 ; manuel_tagstation_c3 p.1 ; photo_console_sync_error p.1 ; proc_remplacement_console_v1 p.1 ; manuel_tagstation_c3 p.3
+Q16,acces,True,1.0,1.0,128.9,rapport_synthese_pannes_saison p.2 ; rapport_synthese_pannes_saison p.1 ; photo_console_sync_error p.1 ; historique_console_collecte p.2 ; proc_nettoyage_objectif_v1 p.2
+Q17,normal,True,1.0,1.0,334.9,schema_reseau_stade p.1 ; schema_reseau_stade p.2 ; schema_reseau_stade p.1 ; schema_alimentation_reseau_cameras p.2 ; schema_alimentation_reseau_cameras p.1
+Q18,normal,True,1.0,1.0,123.4,historique_cam_track_saison p.1 ; codes_alarme_mergeserver_m1 p.2 ; photo_console_sync_error p.1 ; historique_cam_track_saison p.3 ; photo_unite_traitement_t4_orange p.1
+Q19,normal,True,0.0,0.0,120.2,proc_remplacement_camera_v2 p.1 ; proc_remplacement_camera_v2 p.3 ; proc_remplacement_camera_v1 p.2 ; proc_remplacement_camera_v1 p.1 ; photo_unite_traitement_t4_orange p.1
+Q20,acces,False,,,131.7,manuel_tagstation_c3 p.3 ; proc_resynchronisation_horloges_v1 p.2 ; schema_reseau_stade p.1 ; manuel_tagstation_c3 p.1 ; proc_remplacement_console_v1 p.1

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#334155"/>
+    </marker>
+    <style>
+      .box { fill: #eff6ff; stroke: #1e3a8a; stroke-width: 1.8; rx: 8; }
+      .box-sec { fill: #fef3c7; stroke: #b45309; stroke-width: 1.8; rx: 8; }
+      .box-db { fill: #ecfdf5; stroke: #047857; stroke-width: 1.8; rx: 8; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #475569; text-anchor: middle; }
+      .hdr { font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #1e3a8a; text-anchor: middle; }
+      .line { stroke: #334155; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text x="480" y="28" class="hdr">Architecture fonctionnelle — MaintiDoc Livrable 2 (RAG Multimodal + Contrôle d'accès)</text>
+
+  <!-- Ligne 1 : Ingestion & Indexation -->
+  <rect x="30" y="55" width="180" height="72" class="box"/>
+  <text x="120" y="84" class="title">1. Corpus (40 docs)</text>
+  <text x="120" y="102" class="sub">35 PDF + 5 photos + inventaire.csv</text>
+
+  <line x1="210" y1="91" x2="255" y2="91" class="line"/>
+
+  <rect x="255" y="55" width="200" height="72" class="box"/>
+  <text x="355" y="82" class="title">2. Ingestion &amp; OCR</text>
+  <text x="355" y="100" class="sub">PyMuPDF + RapidOCR/EasyOCR</text>
+  <text x="355" y="115" class="sub">Chunks 512c (overlap 50)</text>
+
+  <line x1="455" y1="91" x2="500" y2="91" class="line"/>
+
+  <rect x="500" y="55" width="195" height="72" class="box"/>
+  <text x="597" y="82" class="title">3. Embeddings</text>
+  <text x="597" y="100" class="sub">BGE-M3 (1024d) texte</text>
+  <text x="597" y="115" class="sub">XLM-CLIP ViT-B-32 (512d) image</text>
+
+  <line x1="695" y1="91" x2="740" y2="91" class="line"/>
+
+  <rect x="740" y="55" width="190" height="72" class="box-db"/>
+  <text x="835" y="82" class="title">4. Qdrant (2 collections)</text>
+  <text x="835" y="100" class="sub">maintidoc_text (155 pts)</text>
+  <text x="835" y="115" class="sub">maintidoc_images (22 pts)</text>
+
+  <!-- Connexion verticale Qdrant -> Recherche -->
+  <line x1="835" y1="127" x2="835" y2="215" class="line"/>
+
+  <!-- Ligne 2 : Requête & Contrôle d'accès -->
+  <rect x="30" y="215" width="165" height="76" class="box"/>
+  <text x="112" y="246" class="title">Utilisateur (Streamlit)</text>
+  <text x="112" y="264" class="sub">Question + photo optionnelle</text>
+  <text x="112" y="279" class="sub">Profil YAML sélectionné</text>
+
+  <line x1="195" y1="253" x2="235" y2="253" class="line"/>
+
+  <rect x="235" y="215" width="185" height="76" class="box-sec"/>
+  <text x="327" y="244" class="title">API FastAPI + RBAC</text>
+  <text x="327" y="262" class="sub">POST /search + /element_image</text>
+  <text x="327" y="277" class="sub">Résolution groupes_acces</text>
+
+  <line x1="420" y1="253" x2="460" y2="253" class="line"/>
+
+  <rect x="460" y="215" width="215" height="76" class="box"/>
+  <text x="567" y="244" class="title">Recherche 3 voies</text>
+  <text x="567" y="262" class="sub">Texte→Texte (BGE-M3)</text>
+  <text x="567" y="277" class="sub">Texte→Img &amp; Img→Img (CLIP)</text>
+
+  <line x1="740" y1="253" x2="675" y2="253" class="line"/>
+
+  <rect x="740" y="215" width="190" height="76" class="box-sec"/>
+  <text x="835" y="244" class="title">Pré-filtrage &amp; RRF (k=60)</text>
+  <text x="835" y="262" class="sub">MatchAny(groupes_acces)</text>
+  <text x="835" y="277" class="sub">Top-5 sourcés (doc, page, score)</text>
+
+  <text x="480" y="332" class="sub">Note : Le filtrage Qdrant (MatchAny sur groupes_acces) est appliqué avant toute fusion et restitution ; /element_image vérifie les droits à l'ouverture.</text>
+</svg>

@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le voyant orange clignotant sur le dock GPS ?,photo_dock_gps_orange.jpg,tech_capteur_01,manuel_pulsedock_d1 p.3,photo
+Q02,Quelle est la procédure de calibration des caméras TrackEye T4 ?,,tech_capteur_01,proc_calibration_camera_v1 p.1-2,normal
+Q03,Comment synchroniser les gilets avant un match ?,,tech_capteur_01,proc_charge_synchro_gilets_v1 p.2,normal
+Q04,Que signifie le voyant TEMP orange sur l'unité UT-T4 ?,photo_unite_traitement_t4_orange.jpg,tech_capteur_01,manuel_trackeye_t4 p.4,photo
+Q05,Quelle LED est allumée quand le gilet est en charge ?,photo_gilet_led_rouge.jpg,tech_capteur_01,manuel_pulsevest_v2 p.3,photo
+Q06,Quelle est la dérive d'horloge maximale tolérée pour les caméras ?,,tech_capteur_01,proc_resynchronisation_horloges_v1 p.1,ambigu
+Q07,Quel couple de serrage pour le remplacement d'une caméra ?,,tech_capteur_01,proc_remplacement_camera_v1 p.2 ; proc_remplacement_camera_v2 p.2,contradictoire
+Q08,Comment nettoyer l'objectif d'une caméra ?,,tech_capteur_01,proc_nettoyage_objectif_v1 p.1,normal
+Q09,Que signifie SYNC ERROR sur la console de collecte ?,photo_console_sync_error.jpg,tech_collecte_01,codes_alarme_tagstation_c3 p.1,photo
+Q10,Comment redémarrer le service de fusion sur le serveur ?,,tech_collecte_01,proc_redemarrage_service_fusion_v1 p.1 ; proc_redemarrage_service_fusion_v2 p.1,contradictoire
+Q11,Quelle est la procédure de sauvegarde du serveur MergeServer ?,,tech_collecte_01,proc_sauvegarde_serveur_v1 p.1-2,normal
+Q12,Comment resynchroniser les horloges de la chaîne de collecte ?,,tech_collecte_01,proc_resynchronisation_horloges_v1 p.2,ambigu
+Q13,Que signifie le voyant orange sur le panneau du serveur ?,photo_panneau_serveur_orange.jpg,tech_collecte_01,manuel_mergeserver_m1 p.4,photo
+Q14,Quelle est la procédure de démarrage de la collecte avant un match ?,,tech_collecte_01,proc_demarrage_collecte_v1 p.1-2,normal
+Q15,Comment remplacer une console TagStation défaillante ?,,tech_collecte_01,proc_remplacement_console_v1 p.1-2,normal
+Q16,Consulte les pannes récurrentes de la saison,,responsable_01,rapport_synthese_pannes_saison p.1-2,acces
+Q17,Quel est le schéma du réseau du stade ?,,responsable_01,schema_reseau_stade p.1,normal
+Q18,Combien de caméras ont eu des problèmes d'horloge cette saison ?,,responsable_01,historique_cam_track_saison p.1-3,normal
+Q19,Quelle caméra remplacer selon l'historique ?,,responsable_01,historique_cam_track_saison p.2,normal
+Q20,Accède au manuel de la caméra TrackEye,,tech_collecte_01,aucun (accès refusé),acces

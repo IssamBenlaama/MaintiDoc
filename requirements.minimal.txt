@@ -1,0 +1,53 @@
+# Minimal requirements for quick setup (Python 3.11+ recommended)
+# This version uses pre-compiled packages only
+
+# Core
+python-dotenv==1.0.0
+
+# PDF alternative (simpler than PyMuPDF, no compilation needed)
+pdfplumber==0.10.3
+Pillow==10.4.1
+
+# OCR - only pytesseract (EasyOCR can be added later)
+pytesseract==0.3.10
+
+# Embeddings - using sentence-transformers which includes torch
+sentence-transformers==2.2.2
+
+# Transformers for BGE-M3
+transformers==4.36.2
+
+# CLIP
+open-clip-torch==2.24.0
+
+# Vector database
+qdrant-client==1.7.0
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+# MinIO
+minio==7.2.0
+
+# API and Web
+fastapi==0.108.0
+uvicorn[standard]==0.25.0
+python-multipart==0.0.6
+streamlit==1.29.0
+
+# Utilities
+pandas==2.1.4
+numpy==1.26.2
+pydantic==2.5.3
+pydantic-settings==2.1.0
+tqdm==4.66.1
+
+# Testing
+pytest==7.4.3
+httpx==0.26.0
+
+# Note: This minimal version:
+# - Uses pdfplumber instead of PyMuPDF (no compilation needed)
+# - Skips easyocr initially (can add later)
+# - Skips FlagEmbedding (sentence-transformers is enough)

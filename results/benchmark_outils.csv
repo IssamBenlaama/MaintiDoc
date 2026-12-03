@@ -1,0 +1,5 @@
+﻿Composant,Option,Qualité,Temps,Mémoire,Licence,Décision
+OCR,RapidOCR (ONNX),3243 caractères / 333 mots sur 7 pages,43.22s (7 pages),+59 Mo RAM,Apache 2.0,Retenu
+OCR,EasyOCR (PyTorch),3336 caractères / 474 mots sur 7 pages,113.02s (7 pages),+264 Mo RAM,Apache 2.0,Écarté
+Encodeur texte-image,xlm-roberta-base-ViT-B-32 (512d),10/10 figures retrouvées (Recall@5=100%),16.16s (22 img + 10 req),+1631 Mo RAM (CPU),MIT,Écarté
+Encodeur texte-image,ViT-B-16-SigLIP-i18n-256 (768d),10/10 figures retrouvées (Recall@5=100%),7.04s (22 img + 10 req),+335 Mo RAM (CPU),Apache 2.0,Retenu

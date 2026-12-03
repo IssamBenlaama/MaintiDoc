@@ -1,0 +1,80 @@
+{
+  "details": [
+    {
+      "document_id": "proc_remplacement_camera_v1",
+      "engine": "RapidOCR (ONNX)",
+      "has_text_layer": false,
+      "pages": 3,
+      "temps_secondes": 22.69,
+      "caracteres_extraits": 1500,
+      "mots_extraits": 171,
+      "preview": "Procedure de remplacement d'une camera TrackEye T4 (v1) Remplacementd'une camera TrackEye T4-version vl Cette procedure decrit le remplacement d'une camera defe"
+    },
+    {
+      "document_id": "proc_nettoyage_objectif_v1",
+      "engine": "RapidOCR (ONNX)",
+      "has_text_layer": false,
+      "pages": 2,
+      "temps_secondes": 10.8,
+      "caracteres_extraits": 938,
+      "mots_extraits": 89,
+      "preview": "Procedure-nettoyage de I'objectif d'une camera Nettoyage del'objectif Le nettoyage de 'objectif est realise avant chaque match depuis la nacelle ou, si possible"
+    },
+    {
+      "document_id": "proc_remplacement_console_v1",
+      "engine": "RapidOCR (ONNX)",
+      "has_text_layer": false,
+      "pages": 2,
+      "temps_secondes": 9.73,
+      "caracteres_extraits": 805,
+      "mots_extraits": 73,
+      "preview": "Procedure-remplacement d'une consolede collecte Remplacementd'une consoleTagStationC3 1 Prevenir le responsable de maintenance et le collecteur concerne. 21 Not"
+    },
+    {
+      "document_id": "proc_remplacement_camera_v1",
+      "engine": "EasyOCR (PyTorch)",
+      "has_text_layer": false,
+      "pages": 3,
+      "temps_secondes": 52.64,
+      "caracteres_extraits": 1532,
+      "mots_extraits": 225,
+      "preview": "Procedure de remplacement d'une camera TrackEye T4 (vl) Remplacement d'une caméra TrackEye T4 version vl Cette procédure décrit le remplacement d'une caméra déf"
+    },
+    {
+      "document_id": "proc_nettoyage_objectif_v1",
+      "engine": "EasyOCR (PyTorch)",
+      "has_text_layer": false,
+      "pages": 2,
+      "temps_secondes": 35.43,
+      "caracteres_extraits": 973,
+      "mots_extraits": 139,
+      "preview": "Procedure nettoyage de l'objectif d'une camera Nettoyage de l'objectif Le nettoyage de l'objectif est réalisé avant chaque match depuis la nacelle ou, si possib"
+    },
+    {
+      "document_id": "proc_remplacement_console_v1",
+      "engine": "EasyOCR (PyTorch)",
+      "has_text_layer": false,
+      "pages": 2,
+      "temps_secondes": 24.95,
+      "caracteres_extraits": 831,
+      "mots_extraits": 110,
+      "preview": "Procedure remplacement dune console de collecte Remplacement d'une console TagStation C3 Prévenir le responsable de maintenance et le collecteur concerné. Noter"
+    }
+  ],
+  "summary": {
+    "rapidocr": {
+      "time": 43.22428488731384,
+      "chars": 3243,
+      "words": 333,
+      "pages": 7,
+      "mem_mb": 58.6
+    },
+    "easyocr": {
+      "time": 113.02351570129395,
+      "chars": 3336,
+      "words": 474,
+      "pages": 7,
+      "mem_mb": 263.7
+    }
+  }
+}
